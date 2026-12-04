@@ -5,12 +5,12 @@ class Solution {
 
         while(left<=right){
             if(s.charAt(left) == s.charAt(right)){
-                break;
+                return left;
             }
             left++;
             right--;
         }
 
-        return left<=right ? left : -1;
+        return -1;
     }
 }
