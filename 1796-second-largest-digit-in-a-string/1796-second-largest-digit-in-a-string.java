@@ -15,6 +15,6 @@ class Solution {
             }
         }
 
-        return a==b ? -1 : b;
+        return b;
     }
 }
